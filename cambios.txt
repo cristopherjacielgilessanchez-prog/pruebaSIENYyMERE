@@ -1,0 +1,13 @@
+Cambios realizados - Segundo commit
+=====================================
+
+Archivo modificado: login.html
+
+Cambios de colores aplicados:
+- Fondo: de azul oscuro (#1a1a2e) a verde oscuro (#0d2b1f)
+- Icono principal: de rojo/azul a verde (#00c97a / #0e5c40)
+- Botón de login: de rojo (#e94560) a verde (#00c97a)
+- Links (olvidaste contraseña, regístrate): de rojo a verde (#00c97a)
+- Input focus: de rojo a verde (#00c97a)
+
+Paleta nueva: verde / teal
